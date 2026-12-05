@@ -1,0 +1,14 @@
+# Cargo
+/target
+**/*.rs.bk
+
+# rustc dumps stack traces here on an internal compiler error
+rustc-ice-*.txt
+
+# cargo mutants
+**/mutants.out*/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
