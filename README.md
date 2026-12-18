@@ -16,7 +16,6 @@ GitHub release with checksums and build provenance.
      with Repository admin allowed to bypass. On tags `v*`, restrict creations, updates and deletions to Repository
      admin.
    - **Actions → General → Workflow permissions**: read repository contents and packages.
-4. If an agent should work on it, add the repository to `REPOS` in agentbox and give the bot Write.
 
 ## Develop
 
