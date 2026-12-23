@@ -10,7 +10,8 @@ GitHub release with checksums and build provenance.
 1. On GitHub, **Use this template** → **Create a new repository**, then clone it.
 2. Replace `rust-template` and `rust_template` everywhere (`Cargo.toml`, `src/main.rs`, `tests/`, the `BIN` variable
    in `.github/workflows/release.yml`, this README), then `cargo generate-lockfile && make check`. Edit the
-   description, keywords and categories in `Cargo.toml`, replace `greet` with real code, and rewrite this README.
+   description, keywords and categories in `Cargo.toml`, replace `greet` with real code, and rewrite this README. Keep
+   `AGENTS.md`, and add to it what the code does not show: decisions, traps, and things never to do.
 3. Repository settings, so it matches the other eddieland repos:
    - **Rulesets**: on the default branch, require a pull request with 1 approval and the `ci-passed` status check,
      with Repository admin allowed to bypass. On tags `v*`, restrict creations, updates and deletions to Repository
