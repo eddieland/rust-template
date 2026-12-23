@@ -22,8 +22,8 @@ make deny                     # advisories, licenses and crate sources: run it w
 ## How to work
 
 - Work on a branch and open a pull request; never push to `main`. One concern per pull request, kept small.
-- Pull requests are squash-merged, so the title becomes the commit on `main`: write one a person can read, with a
-  conventional commit prefix (`feat:`, `fix:`, `docs:`).
+- Pull requests are squash-merged, and the title (or a single commit's subject) becomes the commit on `main`: give
+  both the same words, ones a person can read, with a conventional commit prefix (`feat:`, `fix:`, `docs:`).
 - Before you open one, run `make check`. Say in it what changed, how you checked it and what you could not check.
 - Open it as a draft. A fresh reviewer (an agent that did not write it) reads the diff, and its findings are settled,
   before it merges. Leave merging to Eddie unless he says otherwise.
@@ -49,4 +49,5 @@ make deny                     # advisories, licenses and crate sources: run it w
 ## Tests
 
 - Integration tests in `tests/` call the public API. Unit tests sit in a `#[cfg(test)] mod tests` beside the code.
+- Every `assert!` and `assert_eq!` carries a message saying what it checks: clippy does not look at asserts in tests.
 - No network in tests.
